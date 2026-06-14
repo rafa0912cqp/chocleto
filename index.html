@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHOCLETO</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:80px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1200');
+    background-size:cover;
+    background-position:center;
+}
+
+.logo{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #ffcc66;
+    box-shadow:0 0 20px rgba(255,204,102,.6);
+}
+
+header h1{
+    margin-top:20px;
+    color:#ffcc66;
+    font-size:3rem;
+}
+
+header p{
+    margin:20px 0;
+    font-size:1.2rem;
+}
+
+/* BOTONES */
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:15px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.whatsapp{
+    background:#25D366;
+    box-shadow:0 0 15px #25D366;
+}
+
+.tiktok{
+    background:#111;
+    border:1px solid #ff0050;
+    box-shadow:0 0 15px rgba(255,0,80,.4);
+}
+
+.maps{
+    background:#ffcc66;
+    color:black;
+    box-shadow:0 0 15px rgba(255,204,102,.5);
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* SECCIONES */
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#ffcc66;
+}
+
+/* MENÚ */
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.menu-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,204,102,.3);
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,204,102,.2);
+}
+
+.menu-card h3{
+    color:#ffcc66;
+    margin-bottom:10px;
+}
+
+/* GALERÍA */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid rgba(255,204,102,.3);
+    box-shadow:0 0 15px rgba(255,204,102,.2);
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:40px 20px;
+    border-top:2px solid #ffcc66;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="chicleto.jpeg" class="logo" alt="CHOCLETO">
+
+<h1>CHOCLETO</h1>
+
+<p>Más que choclo, una bomba de sabores en tu paladar 🌽🔥</p>
+
+<a class="btn whatsapp"
+href="https://wa.me/593963044088"
+target="_blank">
+WhatsApp
+</a>
+
+<a class="btn tiktok"
+href="https://www.tiktok.com/@chocleto.20"
+target="_blank">
+TikTok
+</a>
+
+<a class="btn maps"
+href="https://www.google.com/maps/place/CHOCLETO/"
+target="_blank">
+Ubicación
+</a>
+
+</header>
+</section>
+
+<!-- GALERÍA -->
+
+<section>
+
+<h2>Galería</h2>
+
+<div class="galeria">
+
+<img src="Captura de pantalla 2026-06-13 185102.png" alt="Imagen 1">
+
+<img src="Captura de pantalla 2026-06-13 185124.png" alt="Imagen 2">
+
+<img src="Captura de pantalla 2026-06-13 185136.png" alt="Imagen 3">
+
+<img src="Captura de pantalla 2026-06-13 185102.png" alt="Imagen 4">
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>CHOCLETO</h3>
+
+<p>📍 Esmeraldas, Tolita 2</p>
+
+<p>⌚ Miércoles a Domingo • 17:00 - 22:00</p>
+
+<p>📞 096 304 4088</p>
+
+</footer>
+
+</body>
+</html>
